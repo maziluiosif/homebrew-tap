@@ -2,11 +2,11 @@
 # maziluiosif/oxi (.github/workflows/release.yml, "homebrew" job).
 # Manual edits will be overwritten on the next release.
 cask "oxi" do
-  version "1.59.0"
+  version "1.60.0"
 
   on_macos do
-    sha256 "9d5ff54a01f31c41f0b4c8513053327345afad000bba6a9f17184edacab7c3fc"
-    url "https://github.com/maziluiosif/oxi/releases/download/v1.59.0/oxi-macos-arm64.tar.gz",
+    sha256 "091e4c0d5beabe453fe2493aedf0fa1557a89060b0444d69eb9cb1760e775a07"
+    url "https://github.com/maziluiosif/oxi/releases/download/v1.60.0/oxi-macos-arm64.tar.gz",
         verified: "github.com/maziluiosif/oxi/"
 
     depends_on arch: :arm64
@@ -29,8 +29,8 @@ cask "oxi" do
   end
 
   on_linux do
-    sha256 "b4b87b914ad65474c05e3057ce4e3161a81dbc4e8b8a76cbbd7a77dea8dcf27c"
-    url "https://github.com/maziluiosif/oxi/releases/download/v1.59.0/oxi-linux-x86_64.tar.gz",
+    sha256 "daefd70e080ed4e2b4246363ce0af8ea2a2a9c25f044db4f796462798ebb0268"
+    url "https://github.com/maziluiosif/oxi/releases/download/v1.60.0/oxi-linux-x86_64.tar.gz",
         verified: "github.com/maziluiosif/oxi/"
 
     depends_on arch: :x86_64
